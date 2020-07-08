@@ -1,1 +1,1 @@
-Welcome to the sep-wiki wiki!
+歡迎來到「青山國中小 SEP 永續教育平台」Wiki 頁面。將此平台的構思、功能、發展程度與計畫在此紀錄。
